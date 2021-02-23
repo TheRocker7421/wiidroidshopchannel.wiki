@@ -1,0 +1,1 @@
+It's pretty easy to download Wii games. All you have to do is tap the title you want, and select Download. That's it. Nothing more. Nada. Zilch.
